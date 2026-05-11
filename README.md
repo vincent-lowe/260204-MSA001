@@ -8,8 +8,8 @@ Instructor email: vlowe@salesforce.com
 
 ---
 
-VM login: https://use.cloudshare.com/Class/COdERsbDZ6BguMKeRf7PUhOQ2
+VM login: https://use.cloudshare.com/Class/tuxee
 
-VM Passphrase: Robin the Yellow Yak
+VM Passphrase: Ben the Jealous Elephant
 
 This repo contains copies of the student files used in the labs
